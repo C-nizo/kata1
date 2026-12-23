@@ -162,4 +162,4 @@ Se ha comprobado:
 
 ## Vídeo explicativo
 
-El enlace al vídeo explicativo se añadirá al README una vez realizada la grabación.
+https://youtu.be/yjF2sD1PJqw
